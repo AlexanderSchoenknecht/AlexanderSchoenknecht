@@ -7,8 +7,10 @@ Builder. Heterogeneous agent teams on local compute nodes, driving full producti
 - Scaling intelligence on a budget: 48 GB of VRAM on a ten-year-old X99 board
 - Closing the loop from CAD to simulation to CNC, with agents doing the CAM
 
+**Out now**
+- [Tasmota dashboard](https://github.com/AlexanderSchoenknecht/tasmota-dashboard) with MCP control and per-plug human opt-in: smart plugs without the vendor app
+
 **Coming here soon**
-- Tasmota dashboard with MCP control and per-plug human opt-in
 - Write-ups: the budget multi-GPU build, harness-free agent behaviour, design to metal with one harness
 
 *The framework is the asset, not the brains.*
