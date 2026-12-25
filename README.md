@@ -9,6 +9,7 @@ Builder. Heterogeneous agent teams on local compute nodes, driving full producti
 
 **Out now**
 - [Tasmota dashboard](https://github.com/AlexanderSchoenknecht/tasmota-dashboard) with MCP control and per-plug human opt-in: smart plugs without the vendor app
+- [I hired a team of local models. Most days, one was enough.](https://github.com/AlexanderSchoenknecht/heterogeneous-agent-teams): test results from my agent team, with the data
 
 **Coming here soon**
 - Write-ups: the budget multi-GPU build, harness-free agent behaviour, design to metal with one harness
