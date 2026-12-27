@@ -8,6 +8,7 @@ Builder. Heterogeneous agent teams on local compute nodes, driving full producti
 - Closing the loop from CAD to simulation to CNC, with agents doing the CAM
 
 **Out now**
+- [Local LLM seat checks](https://github.com/AlexanderSchoenknecht/local-llm-seat-checks): which job would I give this model? First report: [Muse Glimmer 1.5 30B](https://github.com/AlexanderSchoenknecht/local-llm-seat-checks/blob/main/reports/muse-glimmer-1.5-30b.md) on FRAMES and agent tasks
 - [Tasmota dashboard](https://github.com/AlexanderSchoenknecht/tasmota-dashboard) with MCP control and per-plug human opt-in: smart plugs without the vendor app
 - [I hired a team of local models. Most days, one was enough.](https://github.com/AlexanderSchoenknecht/heterogeneous-agent-teams): test results from my agent team, with the data
 
