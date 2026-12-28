@@ -5,7 +5,7 @@ Builder. Heterogeneous agent teams on local compute nodes, driving full producti
 **What I work on**
 - Mixed-model agent teams on home hardware: harnesses per model family, cross-grading, trust levels
 - Scaling intelligence on a budget: 48 GB of VRAM on a ten-year-old X99 board
-- Closing the loop from CAD to simulation to CNC, with agents doing the CAM
+- Closing the loop from CAD to simulation to CNC, with agents programming the CAM and a machinist at the machine
 
 **Out now**
 - [An agent harness for CAD and CAM in Autodesk Fusion](https://github.com/AlexanderSchoenknecht/fusion-cad-cam-agent-harness): design, toolpath checks and a shared knowledge base, with the first machined part
