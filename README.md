@@ -3,10 +3,11 @@
 Builder. Heterogeneous agent teams on local compute nodes, driving full production: design, sim, CAM, print, metal.
 
 <p>
-<a href="https://github.com/AlexanderSchoenknecht/fusion-cad-cam-agent-harness"><img src="https://raw.githubusercontent.com/AlexanderSchoenknecht/fusion-cad-cam-agent-harness/main/images/robot-simulation-part-pick.gif" alt="Simulation: a SCARA robot arm reaches into a 3D printer, grips a part and brings it out" height="210"></a>
-<a href="https://github.com/AlexanderSchoenknecht/fusion-cad-cam-agent-harness"><img src="images/lower-arm-clearing-chips.gif" alt="CNC machining: compressed air blows chips off the milled aluminium lower arm of the robot" height="210"></a>
-<a href="https://github.com/AlexanderSchoenknecht/fusion-cad-cam-agent-harness"><img src="images/arm-moving-under-joystick-control.gif" alt="The real CNC-milled SCARA robot arm swings on the workbench, driven by stepper motors and belts" height="210"></a>
-<br><sub>Simulation: the arm takes a part out of the printer. Machining: the lower arm. Real arm: both joints moving on the bench.</sub>
+<a href="https://github.com/AlexanderSchoenknecht/fusion-cad-cam-agent-harness"><img src="https://raw.githubusercontent.com/AlexanderSchoenknecht/fusion-cad-cam-agent-harness/main/images/robot-simulation-part-pick.gif" alt="Simulation: a SCARA robot arm reaches into a 3D printer, grips a part and brings it out" height="200"></a>
+<a href="https://github.com/AlexanderSchoenknecht/fusion-cad-cam-agent-harness"><img src="images/lower-arm-clearing-chips.gif" alt="CNC machining: compressed air blows chips off the milled aluminium lower arm of the robot" height="200"></a>
+<a href="https://github.com/AlexanderSchoenknecht/fusion-cad-cam-agent-harness"><img src="images/arm-moving-under-joystick-control.gif" alt="The real CNC-milled SCARA robot arm swings on the workbench, driven by stepper motors and belts" height="200"></a>
+<a href="https://github.com/AlexanderSchoenknecht/x99-multi-gpu-build"><img src="images/x99-multi-gpu-build.jpg" alt="Multi-GPU build for local LLMs on an X99 board: two graphics cards on 3D-printed brackets outside an open PC case" height="200"></a>
+<br><sub>Simulation: the arm takes a part out of the printer. Machining: the lower arm. Real arm: both joints moving. Compute: 48 GB of VRAM.</sub>
 </p>
 
 **What I work on**
